@@ -37,3 +37,17 @@ Largest accuracy gains:
 
 These results support the project motivation: clean accuracy alone is not enough
 to evaluate Raman classifiers under resource-constrained acquisition.
+
+## Experiment 3: proposed architecture trained on clean data
+
+`experiment3_proposed_clean_training.csv` records the three clean-only runs of
+the proposed multi-scale residual network with squeeze-and-excitation attention.
+The model was pretrained on clean reference spectra and fine-tuned on clean
+fine-tuning spectra. Its clean test accuracy was 78.53% +/- 0.87% and its clean
+test macro-F1 was 78.33% +/- 0.81% across seeds 0--2.
+
+`experiment1_vs_experiment3_clean_comparison.csv` compares this clean result
+with the Experiment 1 baseline checkpoint. The proposed architecture was 3.97
+percentage points lower in clean accuracy (78.53% vs. 82.50%). This comparison
+is descriptive because Experiment 1 reports one released checkpoint whereas
+Experiment 3 reports three independently trained seeds.

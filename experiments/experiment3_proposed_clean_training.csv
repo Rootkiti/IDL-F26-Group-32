@@ -1,0 +1,4 @@
+seed,best_pretrain_epoch,best_finetune_epoch,parameters,clean_val_accuracy,clean_val_macro_f1,clean_test_accuracy,clean_test_macro_f1,pretrain_minutes,finetune_minutes,training_regime,evaluation_condition
+0,13,19,1508138,0.860000,0.853433,0.779333,0.778056,36.556788,2.237380,clean,clean
+1,17,28,1508138,0.853333,0.848889,0.781333,0.779086,36.541933,2.814202,clean,clean
+2,17,28,1508138,0.870000,0.866166,0.795333,0.792649,36.951671,2.793799,clean,clean
