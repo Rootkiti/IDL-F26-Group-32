@@ -1,0 +1,3 @@
+model,parameters
+baseline (released ResNet),1340878
+proposed (ProposedRamanNet),1508138
