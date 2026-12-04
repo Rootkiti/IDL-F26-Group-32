@@ -15,6 +15,7 @@ docs/proposal.pdf
 docs/ramanconformer_architecture.pdf
 cmu-powerpoint-digitaltartan.potx
 presentation/video_script.md
+presentation/build_presentation.py
 
 # Training-curve images: the same numbers are in histories/*.csv, and the Kaggle zips keep the images
 results/*/histories/*.png
