@@ -1,0 +1,5 @@
+model,recipe,run,n_seeds,val_accuracy_mean,val_accuracy_std,selected
+baseline,adam,baseline_adam,3,0.9055555555555556,0.018358568490953596,False
+baseline,adamw,baseline_adamw,3,0.93,0.00666666666666671,True
+ramanconformer,adam,ramanconformer_adam,3,0.9077777777777777,0.02219442706159797,False
+ramanconformer,adamw,ramanconformer_adamw,3,0.9233333333333333,0.00666666666666671,True

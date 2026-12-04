@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Local runs of the notebooks (data downloads, checkpoints)
+outputs/
+
+# Kaggle/Colab downloads (results are unpacked into results/; the zips also hold the checkpoints)
+/*.zip
+
+# The written report (LaTeX sources, figures, tables, PDF, Overleaf bundle) is kept local
+report/
+
+# Local-only files
+docs/proposal.pdf
+docs/ramanconformer_architecture.pdf
+cmu-powerpoint-digitaltartan.potx
+presentation/video_script.md
+
+# Training-curve images: the same numbers are in histories/*.csv, and the Kaggle zips keep the images
+results/*/histories/*.png

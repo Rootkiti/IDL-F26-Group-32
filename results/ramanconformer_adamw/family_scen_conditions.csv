@@ -1,0 +1,16 @@
+group,family,severity,draw,condition,physical,suite_version
+scenario,scenario,fast_acquisition,123,scenario:scenario_fast_acquisition@123,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)",v1-2026-11-25
+scenario,scenario,fast_acquisition,124,scenario:scenario_fast_acquisition@124,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)",v1-2026-11-25
+scenario,scenario,fast_acquisition,125,scenario:scenario_fast_acquisition@125,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)",v1-2026-11-25
+scenario,scenario,handheld_calibrated,123,scenario:scenario_handheld_calibrated@123,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure",v1-2026-11-25
+scenario,scenario,handheld_calibrated,124,scenario:scenario_handheld_calibrated@124,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure",v1-2026-11-25
+scenario,scenario,handheld_calibrated,125,scenario:scenario_handheld_calibrated@125,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure",v1-2026-11-25
+scenario,scenario,handheld_uncalibrated,123,scenario:scenario_handheld_uncalibrated@123,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift,v1-2026-11-25
+scenario,scenario,handheld_uncalibrated,124,scenario:scenario_handheld_uncalibrated@124,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift,v1-2026-11-25
+scenario,scenario,handheld_uncalibrated,125,scenario:scenario_handheld_uncalibrated@125,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift,v1-2026-11-25
+scenario,scenario,low_cost_device,123,scenario:scenario_low_cost_device@123,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure",v1-2026-11-25
+scenario,scenario,low_cost_device,124,scenario:scenario_low_cost_device@124,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure",v1-2026-11-25
+scenario,scenario,low_cost_device,125,scenario:scenario_low_cost_device@125,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure",v1-2026-11-25
+scenario,scenario,beyond_specification,123,scenario:scenario_beyond_specification@123,All four degradations at the held-out severities (beyond typical handheld specifications),v1-2026-11-25
+scenario,scenario,beyond_specification,124,scenario:scenario_beyond_specification@124,All four degradations at the held-out severities (beyond typical handheld specifications),v1-2026-11-25
+scenario,scenario,beyond_specification,125,scenario:scenario_beyond_specification@125,All four degradations at the held-out severities (beyond typical handheld specifications),v1-2026-11-25

@@ -1,6 +1,6 @@
 """Shared acquisition-degradation simulator for the IDL Group 32 project.
 
-The functions below are copied unchanged from ``experiment1_baseline_robustness.ipynb``
+The functions below are copied unchanged from ``archive/experiment1_2_released_baseline.ipynb``
 (Ishimwe Karekezi Guy Gael): the "Degradation functions" cell and the
 "degradation-aware dataset" cell. They are collected here so that every experiment
 applies exactly the same degradations and results stay comparable with

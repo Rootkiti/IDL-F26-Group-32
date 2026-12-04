@@ -1,0 +1,13 @@
+family,broadening,broadening,noise,noise,sampling,sampling,shift,shift
+part,held out,training range,held out,training range,held out,training range,held out,training range
+training,,,,,,,,
+clean,51.76,59.99,19.69,62.53,52.51,62.67,20.22,58.64
+degradation_aware,80.67,82.63,40.43,72.61,79.39,82.58,42.86,76.79
+fam_only_broadening,81.93,83.79,24.16,65.78,79.8,83.38,19.71,59.25
+fam_only_noise,71.14,75.44,44.39,74.61,70.3,76.45,20.8,60.17
+fam_only_sampling,80.98,82.71,24.11,65.07,79.26,82.44,19.63,59.68
+fam_only_shift,58.19,68.26,18.83,61.98,58.12,70.93,59.53,80.54
+fam_without_broadening,80.03,81.95,41.08,72.53,78.9,81.9,46.04,76.96
+fam_without_noise,79.09,81.32,24.11,65.86,77.57,81.15,48.84,77.36
+fam_without_sampling,80.24,81.36,41.56,72.41,79.02,81.46,45.81,76.39
+fam_without_shift,81.67,83.2,42.02,72.94,79.97,82.89,20.74,61.7

@@ -1,0 +1,45 @@
+{
+  "model": "baseline",
+  "recipe": "adamw",
+  "recipe_settings": {
+    "description": "AdamW, weight decay 0.05, warm-up + cosine decay, label smoothing 0.1 (RamanConformer's recipe)",
+    "optimizer": "adamw",
+    "pretrain_lr": 0.0005,
+    "finetune_lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.05,
+    "label_smoothing": 0.1,
+    "warmup_fraction": 0.1
+  },
+  "clean_training": {
+    "batch_size": 64,
+    "pretrain_epochs": 20,
+    "finetune_epochs": 30,
+    "patience": 5
+  },
+  "degaware_training": {
+    "epochs": 10,
+    "lr": 0.0001,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "batch_size": 64,
+    "p_clean": 0.5,
+    "seed_base": 123
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "family_training": true,
+  "extended_suite": "v1-2026-11-25",
+  "quick_test": false,
+  "parameters": 1340878,
+  "code_id": "e80a08951d17",
+  "environment": "kaggle"
+}

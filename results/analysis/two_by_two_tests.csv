@@ -1,0 +1,79 @@
+metric,contrast,estimate,ci_low,ci_high,p_bootstrap,result
+clean,"architecture effect, clean training (RC - base)",-2.166666666666657,-3.5224872827529814,-0.9327642122904491,0.0,negative (95% CI excludes 0)
+clean,"architecture effect, degradation-aware (RC - base)",-1.177777777777763,-2.3002778987089796,-0.09971499443055737,0.033,negative (95% CI excludes 0)
+clean,"training effect, baseline (aug - clean)",-2.4111111111111114,-3.400549441575999,-1.4444410304228466,0.0,negative (95% CI excludes 0)
+clean,"training effect, RamanConformer (aug - clean)",-1.4222222222222172,-2.533322672049205,-0.2108302712440506,0.018,negative (95% CI excludes 0)
+clean,interaction (architecture x training),0.9888888888888943,-0.09999901056289673,2.1336073676745317,0.086,not distinguishable from 0
+clean,RC + aug vs baseline clean (both changes),-3.5888888888888744,-4.622498154640198,-2.533328334490458,0.0,negative (95% CI excludes 0)
+training_range_mean,"architecture effect, clean training (RC - base)",-7.266666666666666,-9.533330369740723,-5.035090936968741,0.0,negative (95% CI excludes 0)
+training_range_mean,"architecture effect, degradation-aware (RC - base)",-1.6129629629629534,-2.3056230073173904,-0.8814797633223861,0.0,negative (95% CI excludes 0)
+training_range_mean,"training effect, baseline (aug - clean)",17.693518518518523,16.608225380380944,18.744497392326597,0.0,positive (95% CI excludes 0)
+training_range_mean,"training effect, RamanConformer (aug - clean)",23.347222222222236,20.524977715685967,26.31019005551934,0.0,positive (95% CI excludes 0)
+training_range_mean,interaction (architecture x training),5.653703703703712,3.458052103718124,8.11118151992562,0.0,positive (95% CI excludes 0)
+training_range_mean,RC + aug vs baseline clean (both changes),16.08055555555557,14.97660544597439,17.238898531844217,0.0,positive (95% CI excludes 0)
+heldout_mean,"architecture effect, clean training (RC - base)",-3.872222222222213,-5.628401093805832,-1.8165287918721595,0.0,negative (95% CI excludes 0)
+heldout_mean,"architecture effect, degradation-aware (RC - base)",4.197222222222216,3.3722232903043454,5.13610599562526,0.0,positive (95% CI excludes 0)
+heldout_mean,"training effect, baseline (aug - clean)",24.79166666666668,23.01942963463565,26.39463811802367,0.0,positive (95% CI excludes 0)
+heldout_mean,"training effect, RamanConformer (aug - clean)",32.86111111111111,29.324968294240534,35.54769021924585,0.0,positive (95% CI excludes 0)
+heldout_mean,interaction (architecture x training),8.069444444444429,6.013533435761931,9.864021820637086,0.0,positive (95% CI excludes 0)
+heldout_mean,RC + aug vs baseline clean (both changes),28.988888888888894,27.136020017787814,30.711230523884293,0.0,positive (95% CI excludes 0)
+noise (training range),"architecture effect, clean training (RC - base)",-8.959259259259255,-10.315180218054188,-7.6369409925407865,0.0,negative (95% CI excludes 0)
+noise (training range),"architecture effect, degradation-aware (RC - base)",-3.8407407407407277,-4.8335138791137275,-2.8851846026049768,0.0,negative (95% CI excludes 0)
+noise (training range),"training effect, baseline (aug - clean)",10.077777777777769,9.107310043440934,10.966844575272662,0.0,positive (95% CI excludes 0)
+noise (training range),"training effect, RamanConformer (aug - clean)",15.196296296296296,13.577310463620568,16.81499332189559,0.0,positive (95% CI excludes 0)
+noise (training range),interaction (architecture x training),5.118518518518528,3.492500508825002,6.67777313540379,0.0,positive (95% CI excludes 0)
+noise (training range),RC + aug vs baseline clean (both changes),6.237037037037041,5.066672894689776,7.351942161719015,0.0,positive (95% CI excludes 0)
+noise (held out),"architecture effect, clean training (RC - base)",-12.011111111111111,-13.799999952316284,-10.166666905085243,0.0,negative (95% CI excludes 0)
+noise (held out),"architecture effect, degradation-aware (RC - base)",-9.64444444444445,-11.399998292326925,-7.90000056227048,0.0,negative (95% CI excludes 0)
+noise (held out),"training effect, baseline (aug - clean)",20.744444444444447,19.13333386182785,22.288889735937115,0.0,positive (95% CI excludes 0)
+noise (held out),"training effect, RamanConformer (aug - clean)",23.111111111111107,20.899166651070118,25.188888659079865,0.0,positive (95% CI excludes 0)
+noise (held out),interaction (architecture x training),2.36666666666666,-0.40055419007937104,4.966947970290978,0.094,not distinguishable from 0
+noise (held out),RC + aug vs baseline clean (both changes),11.099999999999998,9.366668239235876,12.844723525146643,0.0,positive (95% CI excludes 0)
+broadening (training range),"architecture effect, clean training (RC - base)",-15.437037037037044,-20.66777301331361,-11.440462544560432,0.0,negative (95% CI excludes 0)
+broadening (training range),"architecture effect, degradation-aware (RC - base)",-2.151851851851873,-3.1334207289748783,-1.1443489624394154,0.0,negative (95% CI excludes 0)
+broadening (training range),"training effect, baseline (aug - clean)",22.64074074074074,20.69220448533694,24.52275650368795,0.0,positive (95% CI excludes 0)
+broadening (training range),"training effect, RamanConformer (aug - clean)",35.92592592592591,30.621924201647435,41.44496458272138,0.0,positive (95% CI excludes 0)
+broadening (training range),interaction (architecture x training),13.28518518518517,9.122232223550496,18.3891437202692,0.0,positive (95% CI excludes 0)
+broadening (training range),RC + aug vs baseline clean (both changes),20.488888888888866,18.37007054024272,22.5667426817947,0.0,positive (95% CI excludes 0)
+broadening (held out),"architecture effect, clean training (RC - base)",-21.355555555555554,-25.29999017715454,-16.100007072091103,0.0,negative (95% CI excludes 0)
+broadening (held out),"architecture effect, degradation-aware (RC - base)",-3.0222222222222115,-4.111380825440094,-1.8666604161262559,0.0,negative (95% CI excludes 0)
+broadening (held out),"training effect, baseline (aug - clean)",28.911111111111104,26.39968638618787,31.333303600549698,0.0,positive (95% CI excludes 0)
+broadening (held out),"training effect, RamanConformer (aug - clean)",47.24444444444445,40.36664642393589,52.36691979070504,0.0,positive (95% CI excludes 0)
+broadening (held out),interaction (architecture x training),18.333333333333343,13.533341661095626,22.199994524319965,0.0,positive (95% CI excludes 0)
+broadening (held out),RC + aug vs baseline clean (both changes),25.888888888888893,23.566365689039234,28.166651725769043,0.0,positive (95% CI excludes 0)
+shift (training range),"architecture effect, clean training (RC - base)",9.65925925925923,7.710819095373149,11.299989645679789,0.0,positive (95% CI excludes 0)
+shift (training range),"architecture effect, degradation-aware (RC - base)",1.8444444444444628,0.7073145939244224,3.0037918024592822,0.004,positive (95% CI excludes 0)
+shift (training range),"training effect, baseline (aug - clean)",18.140740740740725,16.718225048647977,19.72216948866843,0.0,positive (95% CI excludes 0)
+shift (training range),"training effect, RamanConformer (aug - clean)",10.325925925925958,9.307397686772868,11.4371154208978,0.0,positive (95% CI excludes 0)
+shift (training range),interaction (architecture x training),-7.814814814814767,-9.155743527743534,-6.377772448791396,0.0,negative (95% CI excludes 0)
+shift (training range),RC + aug vs baseline clean (both changes),19.985185185185188,17.985073592927705,21.822482844193775,0.0,positive (95% CI excludes 0)
+shift (held out),"architecture effect, clean training (RC - base)",41.077777777777776,38.766102716326714,43.46693353106578,0.0,positive (95% CI excludes 0)
+shift (held out),"architecture effect, degradation-aware (RC - base)",33.6888888888889,31.932743415236473,35.64580380916595,0.0,positive (95% CI excludes 0)
+shift (held out),"training effect, baseline (aug - clean)",22.633333333333333,20.19861036290725,25.400003790855408,0.0,positive (95% CI excludes 0)
+shift (held out),"training effect, RamanConformer (aug - clean)",15.244444444444454,13.722205062707259,16.77775586644808,0.0,positive (95% CI excludes 0)
+shift (held out),interaction (architecture x training),-7.388888888888879,-10.134184099733831,-4.755299488703411,0.0,negative (95% CI excludes 0)
+shift (held out),RC + aug vs baseline clean (both changes),56.32222222222223,54.12163380533456,58.77830017358064,0.0,positive (95% CI excludes 0)
+sampling (training range),"architecture effect, clean training (RC - base)",-14.329629629629615,-18.163049419720966,-10.233322754502288,0.0,negative (95% CI excludes 0)
+sampling (training range),"architecture effect, degradation-aware (RC - base)",-2.3037037037036896,-3.367027574115325,-1.2444416185220135,0.0,negative (95% CI excludes 0)
+sampling (training range),"training effect, baseline (aug - clean)",19.914814814814804,18.38468591372171,21.48155126306746,0.0,positive (95% CI excludes 0)
+sampling (training range),"training effect, RamanConformer (aug - clean)",31.94074074074073,26.476609359184902,36.61164445181688,0.0,positive (95% CI excludes 0)
+sampling (training range),interaction (architecture x training),12.025925925925925,7.4105557302633684,16.118881056706112,0.0,positive (95% CI excludes 0)
+sampling (training range),RC + aug vs baseline clean (both changes),17.611111111111114,15.658868551254256,19.477755029996235,0.0,positive (95% CI excludes 0)
+sampling (held out),"architecture effect, clean training (RC - base)",-23.20000000000001,-27.06748876720667,-18.766641467809677,0.0,negative (95% CI excludes 0)
+sampling (held out),"architecture effect, degradation-aware (RC - base)",-4.2333333333333485,-5.789150297641759,-2.7333257595698037,0.0,negative (95% CI excludes 0)
+sampling (held out),"training effect, baseline (aug - clean)",26.87777777777778,24.288842777411134,29.32247847318648,0.0,positive (95% CI excludes 0)
+sampling (held out),"training effect, RamanConformer (aug - clean)",45.84444444444444,38.09825696051121,51.58914074301719,0.0,positive (95% CI excludes 0)
+sampling (held out),interaction (architecture x training),18.96666666666666,13.466662019491196,23.32250595092773,0.0,positive (95% CI excludes 0)
+sampling (held out),RC + aug vs baseline clean (both changes),22.64444444444443,19.22190248966216,25.655529126524925,0.0,positive (95% CI excludes 0)
+clean,level: base_clean,84.83333333333333,83.58884448806444,86.14439184466997,,
+training_range_mean,level: base_clean,60.957407407407395,59.415654964331125,62.68444705340597,,
+heldout_mean,level: base_clean,36.04444444444444,34.11381643886367,38.4031105786562,,
+clean,level: base_aug,82.42222222222222,80.86606949567795,83.9999520778656,,
+training_range_mean,level: base_aug,78.65092592592592,77.32302310566106,79.99444929262002,,
+heldout_mean,level: base_aug,60.836111111111116,59.61637143045664,62.08899247770508,,
+clean,level: rc_clean,82.66666666666667,81.39996126294136,83.94439647595087,,
+training_range_mean,level: rc_clean,53.69074074074073,50.71102909433345,57.211828887876536,,
+heldout_mean,level: rc_clean,32.172222222222224,28.89159567033251,36.51706944685429,,
+clean,level: rc_aug,81.24444444444445,79.93329559763272,82.59995589653651,,
+training_range_mean,level: rc_aug,77.03796296296296,75.68268140157063,78.42885077827505,,
+heldout_mean,level: rc_aug,65.03333333333333,63.60831692814827,66.40274626513322,,

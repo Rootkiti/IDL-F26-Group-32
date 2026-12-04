@@ -1,0 +1,11 @@
+comparison,scenario,estimate,ci_low,ci_high,p_bootstrap
+"RamanConformer - baseline, clean",fast_acquisition,-14.48518518518518,-16.759433187544342,-12.633233095208803,0.0
+"RamanConformer - baseline, clean",handheld_calibrated,-9.196296296296296,-10.566921515597235,-7.881370037794114,0.0
+"RamanConformer - baseline, clean",handheld_uncalibrated,12.218518518518522,10.744418650865557,13.7115418828196,0.0
+"RamanConformer - baseline, clean",low_cost_device,-6.9296296296296305,-8.42972091709574,-5.625647716224196,0.0
+"RamanConformer - baseline, clean",beyond_specification,-2.6851851851851842,-4.122500969097018,-1.488610946883759,0.0
+"RamanConformer - baseline, degradation_aware",fast_acquisition,-6.481481481481488,-8.478035082419717,-4.625632729795245,0.0
+"RamanConformer - baseline, degradation_aware",handheld_calibrated,-4.281481481481478,-5.392671740717363,-3.1256393922699806,0.0
+"RamanConformer - baseline, degradation_aware",handheld_uncalibrated,2.107407407407379,0.8073081076145125,3.3336925837728737,0.003
+"RamanConformer - baseline, degradation_aware",low_cost_device,-3.8370370370370352,-5.262954119178988,-2.499439368645355,0.0
+"RamanConformer - baseline, degradation_aware",beyond_specification,0.8481481481481445,-0.837407298386097,2.7001851962672316,0.357

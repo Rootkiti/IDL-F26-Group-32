@@ -1,0 +1,4 @@
+model,parameters,latency_ms_one_spectrum,spectra_per_second_batch,cpu,threads
+baseline,1340878,21.669764991384,188.3510295936101,"Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",16
+ramanconformer,1372670,21.677115000784397,201.17810605790748,"Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",16
+first_proposed,1508138,18.883985001593828,196.47181893453438,"Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",16

@@ -1,0 +1,31 @@
+scenario,model,accuracy,ci_low,ci_high,description
+fast_acquisition,"baseline (adamw), clean",34.444444444444436,32.888777943121056,35.92266681293646,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)"
+fast_acquisition,"baseline (adamw), degradation_aware",59.45555555555556,58.24438522259394,60.67808089984787,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)"
+fast_acquisition,"ramanconformer (adamw), clean",19.959259259259255,18.05536470065514,21.907492553194363,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)"
+fast_acquisition,"ramanconformer (adamw), degradation_aware",52.974074074074075,50.86282385720146,54.90004016293419,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)"
+fast_acquisition,"baseline (released), clean",48.3111111111111,47.02222255369027,49.711389914155006,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)"
+fast_acquisition,"baseline (released), degradation_aware",54.61111111111111,53.300001223882035,55.85583408673604,"Benchtop instrument, exposure cut from 2 s to 0.4 s (noise only)"
+handheld_calibrated,"baseline (adamw), clean",67.93703703703704,66.72583619753519,69.21490589777628,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure"
+handheld_calibrated,"baseline (adamw), degradation_aware",73.75555555555555,72.50294658872815,75.01491526762644,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure"
+handheld_calibrated,"ramanconformer (adamw), clean",58.74074074074075,56.966606047418374,60.51474546392758,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure"
+handheld_calibrated,"ramanconformer (adamw), degradation_aware",69.47407407407407,67.89992933471997,71.19998806052737,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure"
+handheld_calibrated,"baseline (released), clean",71.01111111111112,69.71109708150227,72.25581347942352,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure"
+handheld_calibrated,"baseline (released), degradation_aware",73.98888888888888,72.71109213431676,75.23358995715776,"Handheld analyzer (10 cm^-1 resolution) with reference-channel calibration (+/-2 cm^-1), coarser pixels, 1 s exposure"
+handheld_uncalibrated,"baseline (adamw), clean",42.411111111111104,40.92220164835452,43.967104645238976,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift
+handheld_uncalibrated,"baseline (adamw), degradation_aware",65.75925925925927,64.51417942841847,66.97037527958551,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift
+handheld_uncalibrated,"ramanconformer (adamw), clean",54.629629629629626,52.62911592920619,56.54854989714092,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift
+handheld_uncalibrated,"ramanconformer (adamw), degradation_aware",67.86666666666665,66.36658295989037,69.19999650783008,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift
+handheld_uncalibrated,"baseline (released), clean",44.25555555555556,43.06666848560174,45.50000332295894,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift
+handheld_uncalibrated,"baseline (released), degradation_aware",56.35555555555555,55.144163419802986,57.57777690887451,Same handheld analyzer without recalibration: +/-0.5 nm laser tolerance = 8 cm^-1 shift
+low_cost_device,"baseline (adamw), clean",20.418518518518518,19.44037042972114,21.544998586177826,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure"
+low_cost_device,"baseline (adamw), degradation_aware",42.977777777777774,41.86294400857554,44.177944643629914,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure"
+low_cost_device,"ramanconformer (adamw), clean",13.488888888888887,12.370184906240965,14.670552909374235,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure"
+low_cost_device,"ramanconformer (adamw), degradation_aware",39.14074074074074,37.89942739738357,40.3519242008527,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure"
+low_cost_device,"baseline (released), clean",29.688888888888886,28.55527939895789,30.867225130399067,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure"
+low_cost_device,"baseline (released), degradation_aware",35.477777777777774,34.222225074966744,36.72250375151634,"Low-cost device at the worst handheld resolution (15 cm^-1), very coarse pixels, uncalibrated, 0.4 s exposure"
+beyond_specification,"baseline (adamw), clean",8.04074074074074,7.321851890948083,8.85222271705667,All four degradations at the held-out severities (beyond typical handheld specifications)
+beyond_specification,"baseline (adamw), degradation_aware",16.803703703703707,16.055093523528843,17.58148108091619,All four degradations at the held-out severities (beyond typical handheld specifications)
+beyond_specification,"ramanconformer (adamw), clean",5.355555555555555,4.3777779986461,6.2777781672775745,All four degradations at the held-out severities (beyond typical handheld specifications)
+beyond_specification,"ramanconformer (adamw), degradation_aware",17.651851851851852,15.99990821133057,19.42333572026756,All four degradations at the held-out severities (beyond typical handheld specifications)
+beyond_specification,"baseline (released), clean",14.200000000000001,13.333334513008593,15.144445026914278,All four degradations at the held-out severities (beyond typical handheld specifications)
+beyond_specification,"baseline (released), degradation_aware",16.07777777777778,15.188612428804237,16.96666778375705,All four degradations at the held-out severities (beyond typical handheld specifications)

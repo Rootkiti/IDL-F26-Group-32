@@ -1,0 +1,4 @@
+hypothesis,evidence,supported
+"H1: in the clean regime, RamanConformer loses less accuracy under degradation (training-range mean higher, 95% CI > 0) with at most 1.0 point lower clean accuracy","training-range mean -7.27 [-9.53, -5.04]; clean -2.17 [-3.52, -0.93]",False
+"H2: degradation-aware training helps both networks (training-range gain, 95% CI > 0), but less at held-out severities (held-out gain < training-range gain)","baseline: training range +17.69 [+16.61, +18.74], held out +24.79 [+23.02, +26.39]; RamanConformer: training range +23.35 [+20.52, +26.31], held out +32.86 [+29.32, +35.55]",False
+H3: the architecture gain and the training gain are complementary: the architecture still helps with degradation-aware training (95% CI > 0) and the interaction is not negative,"architecture effect with aug -1.61 [-2.31, -0.88]; interaction +5.65 [+3.46, +8.11]",False

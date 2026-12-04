@@ -1,0 +1,3 @@
+model,recipe,training,n_seeds,clean,clean_std,training_range_mean,training_range_mean_std,heldout_mean,heldout_mean_std,worst_condition,worst_condition_std
+baseline,released,clean,1,82.5,,72.03055555555555,,50.333333333333336,,22.03333333333333,
+baseline,released,degradation_aware,1,83.39999999999999,,75.50277777777778,,54.15,,29.099999999999998,

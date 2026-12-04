@@ -1,0 +1,67 @@
+ablation,training,metric,estimate,ci_low,ci_high,p_bootstrap,result
+rc_flatten_head_adamw,clean,clean,2.055555555555557,0.955266108115519,3.1780438125133545,0.001,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,training_range_mean,5.447222222222223,3.360903741170981,7.189023125295851,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,heldout_mean,1.1111111111111072,-1.7722908360883571,4.338954384438691,0.522,not distinguishable from 0
+rc_flatten_head_adamw,clean,noise (training range),4.9555555555555415,3.1222164382537207,6.592678270406188,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,noise (held out),6.255555555555555,4.944168142974377,7.722501549869774,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,broadening (training range),11.503703703703707,7.610004693269732,14.433606912692388,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,broadening (held out),17.633333333333333,11.000004336237907,25.533321648836136,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,shift (training range),-4.874074074074052,-6.326007131073205,-3.3662907448079875,0.0,negative (95% CI excludes 0)
+rc_flatten_head_adamw,clean,shift (held out),-37.7,-39.966926823059715,-35.53332229455312,0.0,negative (95% CI excludes 0)
+rc_flatten_head_adamw,clean,sampling (training range),10.203703703703681,6.410273909568782,13.544716992312008,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,clean,sampling (held out),18.25555555555556,12.665818259119987,25.799992717802525,0.0,positive (95% CI excludes 0)
+rc_no_attention_adamw,clean,clean,-0.5444444444444514,-1.7999927699565934,0.7666650414466858,0.413,not distinguishable from 0
+rc_no_attention_adamw,clean,training_range_mean,0.38611111111110574,-2.295484896749246,3.6085398122668253,0.817,not distinguishable from 0
+rc_no_attention_adamw,clean,heldout_mean,1.9111111111111043,-0.8999975770711899,4.091734495013947,0.125,not distinguishable from 0
+rc_no_attention_adamw,clean,noise (training range),1.5037037037036924,-0.3703703648514175,3.689161526660123,0.138,not distinguishable from 0
+rc_no_attention_adamw,clean,noise (held out),1.4444444444444429,0.033054649829864516,3.1669458684821907,0.045,positive (95% CI excludes 0)
+rc_no_attention_adamw,clean,broadening (training range),-2.5962962962962948,-7.07083108524482,4.355554804205897,0.515,not distinguishable from 0
+rc_no_attention_adamw,clean,broadening (held out),-0.9444444444444464,-7.03332431614399,3.3999949942032495,0.641,not distinguishable from 0
+rc_no_attention_adamw,clean,shift (training range),4.540740740740773,3.614629275268985,5.503885414865286,0.0,positive (95% CI excludes 0)
+rc_no_attention_adamw,clean,shift (held out),6.666666666666671,5.22193560997645,8.144717911879223,0.0,positive (95% CI excludes 0)
+rc_no_attention_adamw,clean,sampling (training range),-1.9037037037037194,-6.37804667154948,4.211386839548747,0.521,not distinguishable from 0
+rc_no_attention_adamw,clean,sampling (held out),0.47777777777777786,-4.534165859222412,4.022498428821564,0.705,not distinguishable from 0
+rc_single_scale_adamw,clean,clean,-0.5333333333333314,-1.4999966820080985,0.433325817187627,0.264,not distinguishable from 0
+rc_single_scale_adamw,clean,training_range_mean,-1.6175925925925867,-5.388956277941671,1.730693193773423,0.379,not distinguishable from 0
+rc_single_scale_adamw,clean,heldout_mean,-0.3833333333333364,-4.059374136850238,3.292708192020649,0.75,not distinguishable from 0
+rc_single_scale_adamw,clean,noise (training range),-0.10000000000000142,-2.8233291332920345,2.2002815496590364,0.94,not distinguishable from 0
+rc_single_scale_adamw,clean,noise (held out),-0.3111111111111118,-1.5333332183460395,0.9444447917242839,0.623,not distinguishable from 0
+rc_single_scale_adamw,clean,broadening (training range),-3.707407407407402,-8.091665307680763,0.7558371126651703,0.104,not distinguishable from 0
+rc_single_scale_adamw,clean,broadening (held out),0.06666666666666643,-5.166667699813843,6.500833034515376,0.954,not distinguishable from 0
+rc_single_scale_adamw,clean,shift (training range),0.6407407407407675,-1.5519393483797752,2.541201031870299,0.571,not distinguishable from 0
+rc_single_scale_adamw,clean,shift (held out),-0.5888888888888815,-3.8008376955986023,2.1999895572662354,0.714,not distinguishable from 0
+rc_single_scale_adamw,clean,sampling (training range),-3.303703703703711,-8.655825903018316,1.788884475827217,0.255,not distinguishable from 0
+rc_single_scale_adamw,clean,sampling (held out),-0.6999999999999993,-6.144994571804996,6.867498457431789,0.69,not distinguishable from 0
+rc_flatten_head_adamw,degradation_aware,clean,1.6999999999999886,0.66667387882868,2.6888768871625173,0.002,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,training_range_mean,2.390740740740725,1.5703475102782254,3.1861037264267598,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,heldout_mean,-1.7250000000000014,-3.041797423114379,-0.38583404694993967,0.017,negative (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,noise (training range),4.944444444444429,3.8185131715403586,6.022200650638991,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,noise (held out),13.255555555555556,11.044447571039195,15.366949165860808,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,broadening (training range),2.370370370370395,1.333234955867138,3.329715977112441,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,broadening (held out),3.177777777777777,1.2222190697987827,5.511650592088706,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,shift (training range),-0.32222222222223706,-1.3150001234478375,0.6444357335567567,0.487,not distinguishable from 0
+rc_flatten_head_adamw,degradation_aware,shift (held out),-27.677777777777784,-30.08913464844227,-25.076355561614047,0.0,negative (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,sampling (training range),2.5703703703703837,1.6258273522059152,3.4631414049201434,0.0,positive (95% CI excludes 0)
+rc_flatten_head_adamw,degradation_aware,sampling (held out),4.3444444444444485,2.2774979472160433,6.599992662668228,0.0,positive (95% CI excludes 0)
+rc_no_attention_adamw,degradation_aware,clean,0.6333333333333115,-0.5113913118839172,1.8447118500868374,0.287,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,training_range_mean,0.29537037037036384,-0.7694693613383553,1.5150441850225027,0.633,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,heldout_mean,-1.0833333333333215,-2.4197903275489763,0.38617501656214337,0.135,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,noise (training range),-0.30740740740742467,-1.6888850430647502,1.3445355991522496,0.655,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,noise (held out),-4.0333333333333385,-6.711111490925155,-1.6222267349561057,0.0,negative (95% CI excludes 0)
+rc_no_attention_adamw,degradation_aware,broadening (training range),0.23703703703704093,-1.0036978953414508,1.4891622463862042,0.688,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,broadening (held out),-1.2888888888888914,-3.100285232067108,0.755836069583882,0.204,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,shift (training range),1.0592592592592496,-0.200003484884898,2.366666048765173,0.111,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,shift (held out),0.98888888888888,-0.7666569948196458,2.5666515529155776,0.246,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,sampling (training range),0.19259259259258954,-0.8891639444563075,1.3149047560161977,0.737,not distinguishable from 0
+rc_no_attention_adamw,degradation_aware,sampling (held out),0.0,-1.71138400832812,1.6333401203155518,0.973,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,clean,-0.07777777777778283,-1.3333320617675781,1.0999979078769684,0.88,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,training_range_mean,-0.24907407407407334,-1.1473606775204452,0.5686544419990728,0.53,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,heldout_mean,-0.7694444444444457,-1.8639551289379597,0.3778423120578125,0.173,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,noise (training range),-0.5518518518518647,-1.6666593154271303,0.44490508735178264,0.282,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,noise (held out),-2.2222222222222214,-3.7005565812190353,-0.755553419391313,0.006,negative (95% CI excludes 0)
+rc_single_scale_adamw,degradation_aware,broadening (training range),-0.22962962962961342,-1.4112952020433212,0.8857446246676977,0.649,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,broadening (held out),-0.6555555555555515,-2.5113855799039206,1.3891652226447953,0.476,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,shift (training range),0.1222222222222058,-0.8592592510912092,1.114994039138168,0.838,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,shift (held out),0.5666666666666629,-0.4333376884460449,1.5113885203997235,0.277,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,sampling (training range),-0.33703703703703525,-1.4000923269324832,0.6186066899034687,0.47,not distinguishable from 0
+rc_single_scale_adamw,degradation_aware,sampling (held out),-0.7666666666666657,-2.5891636808713274,1.2002741793791438,0.416,not distinguishable from 0
