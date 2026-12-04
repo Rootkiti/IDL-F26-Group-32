@@ -130,7 +130,7 @@ The runs are independent and can run in parallel.
 
 ### Analysis
 
-The results of all runs are already committed in `results/`, so the analysis can be run without retraining. They were produced with embedded code id `e80a08951d17` (commit `5bbc9e2`). Later commits changed only comments and notebook text, so the id printed by today's notebooks is different. To use new runs, unzip each results zip at the root of the repository: it creates `results/<run name>/`.
+The results of all runs are already committed in `results/`, so the analysis can be run without retraining. They were produced with embedded code id `e80a08951d17` (the "Final project version" commit). Later commits changed only comments and notebook text, so the id printed by today's notebooks is different. To use new runs, unzip each results zip at the root of the repository: it creates `results/<run name>/`.
 
 Then:
 
@@ -147,4 +147,4 @@ Ho, C.-S., Jean, N., Hogan, C. A., et al. *Rapid identification of pathogenic ba
 
 ## Authors
 
-Ishimwe Karekezi Guy Gael, Robert Uwitonze, Simeon Hatangimana, Jean Gabriel Mpuhwezimana
+Simeon Hatangimana, Ishimwe Karekezi Guy Gael, Robert Uwitonze, Jean Gabriel Mpuhwezimana
