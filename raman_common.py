@@ -1,4 +1,4 @@
-"""Shared pipeline for the IDL Group 32 notebooks.
+"""Shared pipeline for the training notebooks.
 
 Every training notebook uses this file, so all models get exactly the same data, splits,
 training loops, test conditions and evaluation. It works on Kaggle, Google Colab and a
@@ -57,18 +57,18 @@ ALLOW_OTHER_DATA = False
 # Training recipes
 # ---------------------------------------------------------------------------------------------
 RECIPES = {
-    # The proposal's shared recipe (section 4), used for the first proposed model in Experiments 3-5
-    'adam': dict(description='Adam, betas (0.5, 0.999), no schedule, no label smoothing (proposal section 4)',
+    # The Bacteria-ID training recipe, also used for the first proposed model in Experiments 3-5
+    'adam': dict(description='Adam, betas (0.5, 0.999), no schedule, no label smoothing (Bacteria-ID recipe)',
                  optimizer='adam', pretrain_lr=1e-3, finetune_lr=1e-4, betas=(0.5, 0.999),
                  weight_decay=0.0, label_smoothing=0.0, warmup_fraction=None),
-    # RamanConformer's recipe (docs/ramanconformer_architecture.pdf, Table 5): AdamW with default betas,
+    # RamanConformer's recipe: AdamW with default betas,
     # weight decay, linear warm-up over 10% of the steps then cosine decay, label smoothing 0.1
     'adamw': dict(description="AdamW, weight decay 0.05, warm-up + cosine decay, label smoothing 0.1 (RamanConformer's recipe)",
                   optimizer='adamw', pretrain_lr=5e-4, finetune_lr=1e-4, betas=(0.9, 0.999),
                   weight_decay=0.05, label_smoothing=0.1, warmup_fraction=0.1),
 }
 
-# Same budget for every model (proposal section 4)
+# Same budget for every model
 CLEAN_TRAINING = dict(batch_size=64, pretrain_epochs=20, finetune_epochs=30, patience=5)
 
 # Degradation-aware fine-tuning: identical to Experiments 2, 5 and 7 for every model

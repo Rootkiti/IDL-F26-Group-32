@@ -6,7 +6,7 @@ predictions/*.npz (the predicted class of every test spectrum under every condit
 
 Statistics: paired bootstrap over seeds and test spectra. In every bootstrap replicate the same test
 spectra are drawn for all models (pairing by spectrum) and, when the compared runs have the same seeds,
-the same seed indices are drawn for all of them (pairing by seed index). The proposal's 95% intervals are
+the same seed indices are drawn for all of them (pairing by seed index). The 95% intervals are
 the 2.5th and 97.5th percentiles of the replicates.
 """
 
@@ -197,7 +197,7 @@ def verdict(row, positive=True):
 
 def two_by_two_tests(runs, selected, n_boot=2000):
     """Architecture effects, training effects and their interaction with 95% bootstrap intervals,
-    and the proposal's hypotheses H1-H3."""
+    and the pre-registered hypotheses H1-H3."""
     base, rc = runs[selected['baseline']], runs[selected['ramanconformer']]
     arms = {}
     for tag, run in [('base', base), ('rc', rc)]:
@@ -437,14 +437,14 @@ def scenario_contrasts(runs, pairs, n_boot=2000):
 
 
 def per_family_architecture_gain(runs, selected, n_boot=2000):
-    """Item 10: architecture effect (RC - baseline) per family, training range and held out, both regimes."""
+    """Architecture effect (RC - baseline) per family, training range and held out, both regimes."""
     table, _ = two_by_two_tests(runs, selected, n_boot=n_boot)
     keep = table['contrast'].str.startswith('architecture effect')
     return table[keep & table['metric'].str.contains(r'\(')].reset_index(drop=True)
 
 
 def ablation_tests(runs, full='ramanconformer_adamw', n_boot=2000):
-    """Item 16: each ablation minus the full RamanConformer (same recipe), per training regime, on the clean,
+    """Each ablation minus the full RamanConformer (same recipe), per training regime, on the clean,
     training-range, held-out and per-family metrics, with 95% paired-bootstrap intervals."""
     ablations = [name for name in runs if name.startswith('rc_')]
     weights = standard_condition_weights()

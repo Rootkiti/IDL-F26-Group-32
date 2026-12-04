@@ -16,7 +16,7 @@ conditions needed for the analyses planned in the correction, without changing t
 Random degradations (noise, shift, Poisson, scenarios) are drawn with three test seeds, so the test's
 own randomness can enter the confidence intervals. Seed 123 is the seed of the original 17 conditions.
 
-Physical anchors used for the scenarios (see the report for the full references):
+Physical anchors used for the scenarios (from manufacturer specifications and the Raman literature):
 * Handheld 785 nm Raman analyzers specify 8-15 cm^-1 resolution (FWHM): Thermo TruScan RM/G3 8-10.5,
   Bruker BRAVO 10-12, Metrohm Mira M-3 13-15.
 * Handheld laser wavelength tolerance +/-0.5 nm, about 8 cm^-1 of Raman shift at 785 nm; portable devices

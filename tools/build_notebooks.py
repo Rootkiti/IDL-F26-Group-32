@@ -237,14 +237,14 @@ The baseline is the 1D ResNet of Ho et al. (2019), with the authors' own code (`
 Parts C–E are what the comparison uses. Parts A and B are a reference to the published model.""",
         time='Parts A and B: a few minutes. Parts C–E: the time per epoch is printed; expect roughly 2–4 hours on a T4.',
         recipes=r"""
-`RECIPE = 'adam'` is the proposal's shared recipe (**run 1**). `RECIPE = 'adamw'` is RamanConformer's recipe (**run 3**). Running both gives the two architectures the same tuning effort; the analysis picks each architecture's recipe by validation accuracy."""),
+`RECIPE = 'adam'` is the Bacteria-ID training recipe (**run 1**). `RECIPE = 'adamw'` is RamanConformer's recipe (**run 3**). Running both gives the two architectures the same tuning effort; the analysis picks each architecture's recipe by validation accuracy."""),
     'first_proposed': dict(
         file='02_first_proposed_model.ipynb', recipe='adam', family=False,
         title='02 · First proposed model (multi-scale ResNet + SE)',
         intro=r"""
 Our first proposed architecture (`raman_models.FirstProposedNet`, 1,508,138 parameters): multi-scale stem, residual stages with max pooling, squeeze-and-excitation, global-average-pooling head. It was replaced by RamanConformer because it lost clean accuracy and was fragile to noise and smoothing; it is kept as a documented negative result (Experiments 3–5).
 
-**Optional run.** Its October results are in `results/legacy/`. Re-run it only if the report needs it in the same pipeline as the other models.""",
+**Optional run.** Its October results are in `results/legacy/`. Re-run it only to have it in the same pipeline as the other models.""",
         time='About 40 minutes per seed for clean training on a T4, plus about 30 minutes for the rest.',
         recipes=r"""
 `RECIPE = 'adam'` is the recipe it was originally trained with."""),
@@ -252,7 +252,7 @@ Our first proposed architecture (`raman_models.FirstProposedNet`, 1,508,138 para
         file='03_ramanconformer.ipynb', recipe='adamw', family=True,
         title='03 · RamanConformer',
         intro=r"""
-RamanConformer (`docs/ramanconformer_architecture.pdf`, `raman_models.RamanConformer`, 1,372,670 parameters): multi-scale convolutional stem, 125 spectral segments, six simplified Conformer blocks with multi-head self-attention, attention-pooling head.
+RamanConformer (`raman_models.RamanConformer`, 1,372,670 parameters): multi-scale convolutional stem, 125 spectral segments, six simplified Conformer blocks with multi-head self-attention, attention-pooling head.
 
 | Part | What | Experiment |
 |---|---|---|
@@ -262,7 +262,7 @@ RamanConformer (`docs/ramanconformer_architecture.pdf`, `raman_models.RamanConfo
 | F | Attention-pooling maps: which spectral regions the model weighs, and whether they follow a calibration shift | new |""",
         time='About 30 minutes per seed for clean training on a T4; about 2.5–3.5 hours in total.',
         recipes=r"""
-`RECIPE = 'adamw'` is RamanConformer's own recipe (**run 2**). `RECIPE = 'adam'` is the proposal's shared recipe (**run 4**). Running both gives the two architectures the same tuning effort; the analysis picks each architecture's recipe by validation accuracy."""),
+`RECIPE = 'adamw'` is RamanConformer's own recipe (**run 2**). `RECIPE = 'adam'` is the Bacteria-ID training recipe (**run 4**). Running both gives the two architectures the same tuning effort; the analysis picks each architecture's recipe by validation accuracy."""),
 }
 
 
@@ -364,7 +364,7 @@ Which parts of RamanConformer cause its behaviour? Each variant changes one comp
 | A2′ `rc_single_scale` | Stem kernels 11/11/11 instead of 5/11/21 | Does the multi-scale view matter? | 1,372,542 |
 | A3′ `rc_flatten_head` | Position-specific flattened head instead of attention pooling | Is the pooled head the source of the shift robustness? | 1,399,373 |
 
-RamanConformer itself has 1,372,670 parameters. A1′ is smaller because the attention layers are removed, not just switched off; the report must mention this. The proposal ablated only clean-trained models; RamanConformer's advantage only appears with degradation-aware training, so both regimes are run.
+RamanConformer itself has 1,372,670 parameters. A1′ is smaller because the attention layers are removed, not just switched off, so its results should be read with its size in mind. RamanConformer's advantage only appears with degradation-aware training, so the ablations are run under both clean and degradation-aware training.
 
 The three variants run one after another in this notebook and their results go into one zip.
 """ + PIPELINE_DOC + "\n**Time:** about 30 minutes per seed per variant for clean training on a T4: roughly 5–6 hours in total. If that is too long for one session, set `VARIANTS` to one or two variants per run.\n"
@@ -424,24 +424,24 @@ def analysis_notebook():
     cells = [md(r"""
 # 04 · Analysis
 
-All the analyses for the report, computed from the committed results in `results/` (no GPU, no training). Run it **inside the repo** (VS Code / Jupyter, or `python tools/run_analysis.py`); it does not need Kaggle or Colab. Every table and figure is saved to `results/analysis/`.
+All the analyses of the project, computed from the committed results in `results/` (no GPU, no training). Run it **inside the repo** (VS Code / Jupyter, or `python tools/run_analysis.py`); it does not need Kaggle or Colab. Every table and figure is saved to `results/analysis/`.
 
-| Section | Plan item |
-|---|---|
-| 1. Runs and recipe selection | 2 (equal tuning effort) |
-| 2. The 2×2 with 95% confidence intervals; hypotheses H1–H3 | 3 |
-| 3. Architecture gain per degradation family | 10 |
-| 4. Severity curves, area under the curve, tolerance in physical units | 7, 11, 13 |
-| 5. Pure vs interpolated shift | 6 |
-| 6. Real-life scenarios | 12 |
-| 7. Single-family and leave-one-family-out training | 8, 9 |
-| 8. Real acquisition change (1 s → 2 s) | 14 |
-| 9. Voting over several spectra under a fixed time budget | 15 |
-| 10. Error analysis: isolates, genus, antibiotic group | 17 |
-| 11. Attention-pooling maps | 18 |
-| 12. Ablations | 16 |
-| 13. Cost on a CPU | 21 |
-| 14. Paper reproduction | 4 |
+| Section |
+|---|
+| 1. Runs and recipe selection (equal tuning effort) |
+| 2. The 2×2 with 95% confidence intervals; hypotheses H1–H3 |
+| 3. Architecture gain per degradation family |
+| 4. Severity curves, area under the curve, tolerance in physical units |
+| 5. Pure vs interpolated shift |
+| 6. Real-life scenarios |
+| 7. Single-family and leave-one-family-out training |
+| 8. Real acquisition change (1 s → 2 s) |
+| 9. Voting over several spectra under a fixed time budget |
+| 10. Error analysis: isolates, genus, antibiotic group |
+| 11. Attention-pooling maps |
+| 12. Ablations |
+| 13. Cost on a CPU |
+| 14. Paper reproduction |
 
 Confidence intervals: paired bootstrap over seeds and test spectra (2,000 replicates unless stated). Random test degradations are averaged over their three draws.
 """)]
@@ -468,7 +468,7 @@ def save(table, name):
 runs = A.load_results(ROOT / 'results')
 print('Runs found:', list(runs))
 """))
-    cells.append(md('## 1. Runs and recipe selection\n\nEach architecture uses the recipe with the higher mean clean **validation** accuracy (never test accuracy); on an exact tie, the proposal\'s shared recipe `adam`.'))
+    cells.append(md('## 1. Runs and recipe selection\n\nEach architecture uses the recipe with the higher mean clean **validation** accuracy (never test accuracy); on an exact tie, the Bacteria-ID recipe `adam`.'))
     cells.append(code(r"""
 selection, SELECTED = A.select_recipes(runs)
 save(selection, 'recipe_selection')

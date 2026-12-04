@@ -8,7 +8,7 @@
 
 # Experiment results
 
-This folder contains the baseline robustness experiments for the IDL project.
+This folder contains the baseline robustness experiments of the project.
 
 ## Experiment 1: clean-trained baseline under degradation
 
@@ -104,7 +104,7 @@ Accuracy in %. Proposed values are mean ± std over 3 seeds; baseline values com
 - **With augmentation, the architectures trade strengths.** The proposed model is far better under shift (shift 15: 72.9% vs 29.2%) and
   slightly better on the held-out mean (54.9 vs 54.0). The baseline is better under noise (noise 2: 53.4% vs 33.8%) and about 5 points
   better under broadening and sampling, which roughly matches its clean-accuracy lead.
-- **Against the proposal's success criterion** (smaller loss under degradation without a substantial clean penalty), the result is mixed.
+- **Against the pre-set success criterion** (smaller loss under degradation without a substantial clean penalty), the result is mixed.
   The drop from clean to held-out is smaller for the proposed model (23.4 vs 29.2 points), but it starts 4.9 points lower on clean data.
 
 **Caveats.** The baseline numbers come from the authors' single checkpoint trained with their own protocol, so the architecture comparison

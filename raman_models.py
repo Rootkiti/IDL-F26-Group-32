@@ -1,4 +1,4 @@
-"""The three architectures compared in the IDL Group 32 project.
+"""The three architectures compared in this project: baseline ResNet, first proposed model, RamanConformer.
 
 The model code is copied unchanged from where it was first written; only class names were
 prefixed so the three models can live in one file. Class names do not appear in saved weights,
@@ -8,8 +8,7 @@ so checkpoints load the same way as before.
   https://github.com/csho33/bacteria-ID, MIT License, Copyright (c) 2019 Chi-Sing Ho.
 * First proposed model: multi-scale ResNet with squeeze-and-excitation (Experiments 3-5),
   from ``archive/experiment3_4_5_first_proposed.ipynb``.
-* RamanConformer: ``docs/ramanconformer_architecture.pdf``, from section 7 of
-  ``archive/experiment6_7_ramanconformer.ipynb``.
+* RamanConformer: our architecture, from section 7 of ``archive/experiment6_7_ramanconformer.ipynb``.
 
 Use ``build(name)`` to create a model; it checks the parameter count.
 """
@@ -357,7 +356,7 @@ class PositionSpecificHead(nn.Module):
 
 
 class RamanConformerFlattenHead(RamanConformer):
-    """A3': attention pooling replaced by a position-specific flattened head (the proposal's ablation A3).
+    """A3': attention pooling replaced by a position-specific flattened head (ablation A3).
     Tests whether the pooled, position-free head is what makes RamanConformer robust to calibration shift."""
 
     def __init__(self, n_classes=30, d_model=128, n_heads=8, n_blocks=6, ffn_expansion=2, dw_kernel=15, dropout=0.1):

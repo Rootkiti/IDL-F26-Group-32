@@ -1,4 +1,4 @@
-"""Shared acquisition-degradation simulator for the IDL Group 32 project.
+"""Shared acquisition-degradation simulator: noise, broadening, calibration shift and coarse sampling.
 
 The functions below are copied unchanged from ``archive/experiment1_2_released_baseline.ipynb``
 (Ishimwe Karekezi Guy Gael): the "Degradation functions" cell and the
