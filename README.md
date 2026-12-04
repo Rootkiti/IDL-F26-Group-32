@@ -147,4 +147,4 @@ Ho, C.-S., Jean, N., Hogan, C. A., et al. *Rapid identification of pathogenic ba
 
 ## Authors
 
-Simeon Hatangimana, Ishimwe Karekezi Guy Gael, Robert Uwitonze, Jean Gabriel Mpuhwezimana
+Simeon Hatangimana., Ishimwe Karekezi Guy Gael, Robert Uwitonze, Jean Gabriel Mpuhwezimana
